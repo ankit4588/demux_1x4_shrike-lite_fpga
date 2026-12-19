@@ -1,5 +1,3 @@
-# demux_1x4_shrike-lite_fpga
-multi-zone_alarm_selection_system
 # Multi-Zone Alarm Selection System
 
 ** FPGA Programming for IoT (CSE 2596)**

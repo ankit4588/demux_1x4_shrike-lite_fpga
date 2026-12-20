@@ -1,6 +1,6 @@
 # Multi-Zone Alarm Selection System
 
-** FPGA Programming for IoT (CSE 2596)**
+**FPGA Programming for IoT (CSE 2596)**
 
 A 1:4 Demultiplexer-based Multi-Zone Alarm Selection System implemented using Verilog HDL on the **Vicharak Shrike Lite FPGA Board**.
 
